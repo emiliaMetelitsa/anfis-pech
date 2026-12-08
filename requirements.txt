@@ -1,0 +1,7 @@
+# Python 3.9-3.12 (64-bit).
+# matlabengine version must match your MATLAB release: R2025b -> 25.2.*, R2026a -> 26.1.*
+numpy
+scipy
+matplotlib
+scikit-fuzzy
+matlabengine==25.2.*
